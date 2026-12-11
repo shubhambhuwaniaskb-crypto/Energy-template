@@ -1,0 +1,7 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+numpy>=1.26,<3
+scipy>=1.12,<2
+numba>=0.60,<1
+pypdf>=5,<7
+python-pptx>=1,<2

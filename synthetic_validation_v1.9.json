@@ -1,0 +1,86 @@
+[
+  {
+    "resolution": 60,
+    "years": 1,
+    "requested_policy": "autonomous_lp",
+    "used_policies": [
+      "autonomous annual LP"
+    ],
+    "blocks": 8760,
+    "max_energy_error": 1.4210854715202004e-14,
+    "max_export_mw": 50.0,
+    "audit_checks": 54,
+    "max_financial_balance_error": 0.0,
+    "seconds": 0.9974453980003091
+  },
+  {
+    "resolution": 15,
+    "years": 1,
+    "requested_policy": "autonomous_lp",
+    "used_policies": [
+      "autonomous annual LP"
+    ],
+    "blocks": 35040,
+    "max_energy_error": 3.552713678800501e-15,
+    "max_export_mw": 50.0,
+    "audit_checks": 54,
+    "max_financial_balance_error": 0.0,
+    "seconds": 3.516511081000317
+  },
+  {
+    "resolution": 60,
+    "years": 25,
+    "requested_policy": "economic_fast",
+    "used_policies": [
+      "economic arbitrage 2"
+    ],
+    "blocks": 219000,
+    "max_energy_error": 1.4210854715202004e-14,
+    "max_export_mw": 50.0,
+    "audit_checks": 534,
+    "max_financial_balance_error": 3.8902214782865485e-13,
+    "seconds": 0.3140094210002644
+  },
+  {
+    "resolution": 15,
+    "years": 25,
+    "requested_policy": "economic_fast",
+    "used_policies": [
+      "economic arbitrage 2"
+    ],
+    "blocks": 876000,
+    "max_energy_error": 1.4210854715202004e-14,
+    "max_export_mw": 50.0,
+    "audit_checks": 534,
+    "max_financial_balance_error": 3.126388037344441e-13,
+    "seconds": 0.6257710899999438
+  },
+  {
+    "resolution": 60,
+    "years": 25,
+    "requested_policy": "autonomous_lp",
+    "used_policies": [
+      "autonomous annual LP"
+    ],
+    "blocks": 219000,
+    "max_energy_error": 2.842170943040401e-14,
+    "max_export_mw": 50.0,
+    "audit_checks": 534,
+    "max_financial_balance_error": 3.8902214782865485e-13,
+    "seconds": 21.232855193000432
+  },
+  {
+    "resolution": 15,
+    "years": 25,
+    "requested_policy": "autonomous_lp",
+    "used_policies": [
+      "autonomous annual LP"
+    ],
+    "blocks": 876000,
+    "max_energy_error": 1.4210854715202004e-14,
+    "max_export_mw": 50.0,
+    "audit_checks": 534,
+    "max_financial_balance_error": 3.126388037344441e-13,
+    "seconds": 92.86855445800029
+  }
+]
